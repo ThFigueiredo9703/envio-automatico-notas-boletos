@@ -1,0 +1,9 @@
+# Dados reais de cada computador: nunca vao para o GitHub
+config.ini
+emails.csv
+emails_anterior.csv
+clientes_outros.csv
+historico_envios.csv
+texto_do_email.txt
+*.tmp
+__pycache__/
